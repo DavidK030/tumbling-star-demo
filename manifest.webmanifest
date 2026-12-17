@@ -1,0 +1,11 @@
+{
+  "name": "Tumbling-Star",
+  "short_name": "Tumbling-Star",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FBF3F8",
+  "theme_color": "#6C2BD9",
+  "icons": [
+    { "src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}
